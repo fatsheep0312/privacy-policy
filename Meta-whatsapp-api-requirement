@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>Privacy Policy</title>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p>We are committed to protecting your personal data. When you use our helpdesk integration platform or contact us via WhatsApp, we collect only the information necessary to deliver support—such as your name, contact details, and conversation history. Data is transmitted over encrypted channels and stored on secured servers with role-based access controls. We never sell personal data and only share it with trusted partners when required to provide the service or comply with legal obligations. </p>
+  <h1>Terms of Service</h1>
+  <p> By using our helpdesk integration platform, you agree to the following terms:
+You will not engage in unlawful activities, infringe others’ rights, or compromise system security.
+You must ensure that any information you provide is accurate and that you have the right to share it.
+We may modify service features as needed and reserve the right to suspend or terminate access when necessary.
+Services are provided “as is,” without guarantees of uninterrupted availability.</p>
+  <h1> User Data Deletion Instructions </h1>
+  <p> To request deletion of your personal data:
+Email privacy@example.com with the subject line “Data Deletion Request.”
+Include identifying information (e.g., account, registered email, conversation date) so we can verify your identity.
+We will confirm receipt, complete verification, and delete the data within 30 days, then notify you of the outcome.
+If your data was submitted through a third party (e.g., a corporate customer), please ask them to file the request on your behalf.</p>
+
+</body>
+</html>
